@@ -42,7 +42,7 @@ celular: (11)93042-4910
 ### Rodrigo Kenshin Viana Matayoshi
 Linkedin: Rodrigo Kenshin Matayoshi <br>
 Github: Kenshin1072 <br>
-email:    <br>
+email: rodrigo.kenshin.1@gmail.com<br>
 celular: (11)98857-1564
 
 <a href="https://www.linkedin.com/in/rodrigo-kenshin-matayoshi-9ab992364/"> <img loading = "lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="40" height="40"/>
