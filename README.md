@@ -14,7 +14,7 @@ celular: (11)98881-1585
 ### Gustavo Hackime Costa
 Linkedin: Gustavo Hackime Costa<br>
 Github: IAmIndex <br>
-email:    <br>
+email: gustavohackime@gmail.com<br>
 celular: (11)98335-1789    
 
 <a href="https://www.linkedin.com/in/gustavo-hackime-costa/"> <img loading = "lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="40" height="40"/>
